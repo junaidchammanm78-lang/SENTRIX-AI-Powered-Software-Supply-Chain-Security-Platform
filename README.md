@@ -1,0 +1,2 @@
+# SENTRIX-AI-Powered-Software-Supply-Chain-Security-Platform
+SENTRIX is an AI-powered software security platform that analyzes third-party dependencies to detect vulnerabilities. It checks package files using the OSV database, prioritizes risks, and provides explanations and remediation guidance. It supports CycloneDX SBOM generation and downloadable security reports, helping developers build safer software.
